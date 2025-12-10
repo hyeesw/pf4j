@@ -1,0 +1,14 @@
+plugins {
+    id 'java'
+}
+
+dependencies {
+    implementation project(':host-api')
+    implementation 'org.pf4j:pf4j:3.13.0'
+
+    annotationProcessor 'org.pf4j:pf4j:3.13.0'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

@@ -1,0 +1,6 @@
+rootProject.name = 'untitled1'
+
+include 'host-api'
+include 'host-app'
+include 'plugin-korean'
+include 'plugin-english'
